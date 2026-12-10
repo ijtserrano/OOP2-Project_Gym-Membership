@@ -1,0 +1,7 @@
+*.class
+*.jar
+gym.dat
+staffcodes.dat
+staffcodes.dat.imported
+.vscode/
+
